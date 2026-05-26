@@ -2,7 +2,11 @@ a
 b
 c
 d
+<<<<<<< HEAD
 eeeeeee
+=======
+1111111111111111111111
+>>>>>>> test-conflict-remote
 f
 g
 
@@ -25,4 +29,8 @@ v
 w
 x
 y
+<<<<<<< HEAD
 zzzzzzzzzzzzzzzzzzz
+=======
+22222222222222222222
+>>>>>>> test-conflict-remote
